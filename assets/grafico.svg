@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" role="img">
+<rect width="760" height="382" fill="#f4efe4"/>
+<text x="32" y="40" font-family="Georgia, serif" font-size="24" fill="#2b2b26">ARA 601 · plano da demonstração</text>
+<text x="32" y="64" font-family="monospace" font-size="13" fill="#5a5648">10 caminhos · 6 ações · 2 conflitos · 3450 bytes a copiar</text>
+<text x="178" y="109" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">iguais</text>
+<rect x="190" y="92" width="430" height="22" rx="3" fill="#7d8b74"/>
+<text x="630" y="109" font-family="monospace" font-size="13" fill="#2b2b26">2</text>
+<text x="178" y="143" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">copiar A → B</text>
+<rect x="190" y="126" width="430" height="22" rx="3" fill="#2e6f8e"/>
+<text x="630" y="143" font-family="monospace" font-size="13" fill="#2b2b26">2</text>
+<text x="178" y="177" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">copiar B → A</text>
+<rect x="190" y="160" width="215" height="22" rx="3" fill="#b07d2b"/>
+<text x="415" y="177" font-family="monospace" font-size="13" fill="#2b2b26">1</text>
+<text x="178" y="211" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">atualizar</text>
+<rect x="190" y="194" width="430" height="22" rx="3" fill="#4a7c59"/>
+<text x="630" y="211" font-family="monospace" font-size="13" fill="#2b2b26">2</text>
+<text x="178" y="245" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">excluir</text>
+<rect x="190" y="228" width="215" height="22" rx="3" fill="#9c4a3c"/>
+<text x="415" y="245" font-family="monospace" font-size="13" fill="#2b2b26">1</text>
+<text x="178" y="279" text-anchor="end" font-family="monospace" font-size="13" fill="#2b2b26">conflitos</text>
+<rect x="190" y="262" width="430" height="22" rx="3" fill="#a31621"/>
+<text x="630" y="279" font-family="monospace" font-size="13" fill="#2b2b26">2</text>
+<text x="32" y="330" font-family="monospace" font-size="13" fill="#5a5648">armário A: 8 arquivos, 249260 bytes · armário B: 7 arquivos, 244095 bytes</text>
+<text x="32" y="352" font-family="monospace" font-size="13" fill="#5a5648">estratégia manual com base de três vias · manifestos de exemplo locais · offline</text>
+</svg>

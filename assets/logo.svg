@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 601 — dois armários de arquivo frente a frente">
+  <rect width="192" height="192" rx="18" fill="#3a3630"/>
+  <rect x="18" y="34" width="62" height="124" rx="6" fill="#57634f" stroke="#1e1c18" stroke-width="3"/>
+  <rect x="112" y="34" width="62" height="124" rx="6" fill="#47586a" stroke="#1e1c18" stroke-width="3"/>
+  <rect x="36" y="46" width="26" height="6" rx="3" fill="#b08d3e"/>
+  <rect x="130" y="46" width="26" height="6" rx="3" fill="#b08d3e"/>
+  <g fill="#fbf7ea" stroke="#cbbf9c">
+    <rect x="27" y="62" width="44" height="13" rx="2"/>
+    <rect x="27" y="82" width="44" height="13" rx="2"/>
+    <rect x="27" y="102" width="44" height="13" rx="2"/>
+    <rect x="121" y="62" width="44" height="13" rx="2"/>
+    <rect x="121" y="82" width="44" height="13" rx="2"/>
+    <rect x="121" y="102" width="44" height="13" rx="2"/>
+  </g>
+  <path d="M84 88h24m0 0-7-7m7 7-7 7" fill="none" stroke="#e8dfc8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 122H84m0 0 7-7m-7 7 7 7" fill="none" stroke="#b07d2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="49" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#f0ead6">A</text>
+  <text x="143" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#f0ead6">B</text>
+</svg>
