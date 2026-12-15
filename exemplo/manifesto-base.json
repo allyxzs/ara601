@@ -1,0 +1,48 @@
+{
+  "versao": 1,
+  "rotulo": "base (última sincronização)",
+  "arquivos": [
+    {
+      "caminho": "antigo/manual.pdf",
+      "tamanho": 5000,
+      "sha256": "f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "compartilhado.txt",
+      "tamanho": 300,
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "docs/orcamento.csv",
+      "tamanho": 800,
+      "sha256": "b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "docs/relatorio.md",
+      "tamanho": 1200,
+      "sha256": "a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "fotos/praia.jpg",
+      "tamanho": 240000,
+      "sha256": "c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "notas/ideias.txt",
+      "tamanho": 450,
+      "sha256": "d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "projetos/plano.txt",
+      "tamanho": 900,
+      "sha256": "e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    }
+  ]
+}

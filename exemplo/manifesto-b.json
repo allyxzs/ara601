@@ -1,0 +1,48 @@
+{
+  "versao": 1,
+  "rotulo": "armário B — pasta local montada",
+  "arquivos": [
+    {
+      "caminho": "compartilhado.txt",
+      "tamanho": 300,
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "docs/orcamento.csv",
+      "tamanho": 860,
+      "sha256": "b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1",
+      "mtime": "2026-12-14T15:45:00.000Z"
+    },
+    {
+      "caminho": "docs/relatorio.md",
+      "tamanho": 1200,
+      "sha256": "a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "fotos/praia.jpg",
+      "tamanho": 240000,
+      "sha256": "c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "caminho": "notas/ideias.txt",
+      "tamanho": 495,
+      "sha256": "d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2",
+      "mtime": "2026-12-14T15:45:00.000Z"
+    },
+    {
+      "caminho": "novo-b.txt",
+      "tamanho": 340,
+      "sha256": "b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "mtime": "2026-12-14T15:45:00.000Z"
+    },
+    {
+      "caminho": "projetos/plano.txt",
+      "tamanho": 900,
+      "sha256": "e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0",
+      "mtime": "2026-12-10T10:00:00.000Z"
+    }
+  ]
+}
